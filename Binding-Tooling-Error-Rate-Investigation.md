@@ -36,3 +36,86 @@ We have assembled a suite of 30 publicly available packages from a variety of pu
 | org.jetbrains.kotlin:kotlin-stdlib | 1.8.0 | 201 |
 | org.reactivestreams:reactive-streams | 1.0.4 | 0 |
 | pub.devrel:easypermissions | 3.0.0 | 0 |
+
+#### Errors Seen
+
+| Error Code | Error Count | Affected Packages | Example |
+|-|-|-|-|
+| CS0102 | 10 | 5 | The type 'AbstractMutableCollectionInvoker' already contains a definition for 'Size' |
+| CS0111 | 42 | 1 | Type 'CollectionsKt' already defines a member called 'MaxOrNull' with the same parameter types |
+| CS0115 | 24 | 3 | 'ImageViewTarget.OnResourceReady(Object, ITransition?)': no suitable method found to override |
+| CS0234 | 23 | 3 | The type or namespace name 'Net' does not exist in the namespace 'Com.Google.Android' (are you missing an assembly reference?) |
+| CS0505 | 3 | 1 | 'AbstractMutableCollectionInvoker.Size()': cannot override because 'AbstractMutableCollection.Size' is not a function |
+| CS0507 | 9 | 1 | 'MutablePropertyReference0.Getter': cannot change access modifiers when overriding 'protected' inherited member 'PropertyReference.Getter' |
+| CS0508 | 2 | 2 | 'LinkedTreeMap.EntrySet()': return type must be 'ICollection' to match overridden member 'AbstractMap.EntrySet()' |
+| CS0533 | 4 | 2 | 'AbstractMutableCollection.Size' hides inherited abstract member 'AbstractCollection.Size()' |
+| CS0534 | 49 | 6 | 'AssetFileDescriptorLocalUriFetcher' does not implement inherited abstract member 'LocalUriFetcher.LoadResource(Uri?, ContentResolver?)' |
+| CS0535 | 92 | 6 | 'Path' does not implement interface member 'IComparable.CompareTo(Object)' |
+| CS0538 | 22 | 2 | 'IValueParser' in explicit interface declaration is not an interface |
+| CS0540 | 2 | 1 | 'AbstractListInvoker.IList.AddAll(ICollection)': containing type does not implement interface 'IList' |
+| CS0544 | 1 | 1 | 'Options.Size': cannot override because 'AbstractCollection.Size()' is not a property |
+| CS0737 | 6 | 1 | 'PropertyReference' does not implement interface member 'IKProperty.Getter'. 'PropertyReference.Getter' cannot implement an interface member because it is not public. |
+| CS0738 | 82 | 8 | 'ByteIterator' does not implement interface member 'IIterator.Next()'. 'ByteIterator.Next()' cannot implement 'IIterator.Next()' because it does not have the matching return type of 'Object'. |
+| CS1715 | 2 | 1 | 'DialogLayout.LayoutMode': type must be 'ViewLayoutMode' to match overridden member 'ViewGroup.LayoutMode' |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
