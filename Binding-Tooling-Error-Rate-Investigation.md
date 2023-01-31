@@ -18,7 +18,7 @@ We have assembled a suite of 30 publicly available packages from a variety of pu
 | com.github.bumptech.glide:okhttp3-integration | 4.13.2 | 2 |
 | com.google.android.exoplayer:exoplayer-common | 2.18.1 | 5 |
 | com.google.android.gms:play-services-location | 20.0.0 | 0 |
-| com.google.android.material:material | 1.6.1 | generator crash |
+| com.google.android.material:material | 1.6.1 | generator crash (43 after fixing crash) |
 | com.google.code.gson:gson | 2.9.1 | 11 |
 | com.google.firebase:firebase-messaging | 23.0.8 | 2 | 
 | com.jakewharton:butterknife | 10.2.3 | 0 |
